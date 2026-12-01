@@ -1,19 +1,19 @@
 {
   "symbol": "SPY",
-  "total_sessions": 41,
-  "winning_days": 15,
+  "total_sessions": 42,
+  "winning_days": 16,
   "losing_days": 25,
   "scratch_days": 1,
-  "win_rate_pct": 37.5,
-  "total_win_rate_pct": 36.6,
+  "win_rate_pct": 39.0,
+  "total_win_rate_pct": 38.1,
   "avg_return_proxy_pct": 1.06,
-  "summary_banner": "37.5% Win Rate (15W - 25L) (1 Scratches)",
+  "summary_banner": "39.0% Win Rate (16W - 25L) (1 Scratches)",
   "regime_stats": {
     "positive_gamma": {
-      "count": 18,
-      "wins": 0,
+      "count": 19,
+      "wins": 1,
       "losses": 17,
-      "win_rate": 0.0
+      "win_rate": 5.6
     },
     "negative_gamma": {
       "count": 23,
@@ -23,6 +23,24 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-11-30",
+      "prior_flip": 718.11,
+      "open_price": 731.83,
+      "high_price": 735.74,
+      "low_price": 728.83,
+      "close_price": 732.92,
+      "call_wall": 734.0,
+      "put_wall": 720.0,
+      "regime": "+Gamma",
+      "planned_action": "Buy Dips / Long Call",
+      "day_high_low": "$735.74 / $728.83",
+      "result": "WIN",
+      "return_proxy": 1.1,
+      "is_real_gamma": true,
+      "gamma_source": "live_yfinance_options",
+      "notes": "Tested opening dip (728.83), surged to 735.74 (>50% to Call Wall 734.00). [Verified Exchange Options Chain]"
+    },
     {
       "date": "2026-11-27",
       "prior_flip": 733.4,
