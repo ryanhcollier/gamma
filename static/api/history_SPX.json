@@ -1,18 +1,18 @@
 {
   "symbol": "SPX",
-  "total_sessions": 42,
+  "total_sessions": 43,
   "winning_days": 17,
-  "losing_days": 24,
+  "losing_days": 25,
   "scratch_days": 1,
-  "win_rate_pct": 41.5,
-  "total_win_rate_pct": 40.5,
-  "avg_return_proxy_pct": 1.04,
-  "summary_banner": "41.5% Win Rate (17W - 24L) (1 Scratches)",
+  "win_rate_pct": 40.5,
+  "total_win_rate_pct": 39.5,
+  "avg_return_proxy_pct": 0.99,
+  "summary_banner": "40.5% Win Rate (17W - 25L) (1 Scratches)",
   "regime_stats": {
     "positive_gamma": {
-      "count": 19,
+      "count": 20,
       "wins": 0,
-      "losses": 18,
+      "losses": 19,
       "win_rate": 0.0
     },
     "negative_gamma": {
@@ -23,6 +23,24 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-01",
+      "prior_flip": 7381.5,
+      "open_price": 7368.47,
+      "high_price": 7417.36,
+      "low_price": 7350.23,
+      "close_price": 7404.2,
+      "call_wall": 7410.0,
+      "put_wall": 7400.0,
+      "regime": "+Gamma",
+      "planned_action": "Buy Dips / Long Call",
+      "day_high_low": "$7417.36 / $7350.23",
+      "result": "LOSS",
+      "return_proxy": -1.07,
+      "is_real_gamma": true,
+      "gamma_source": "thetadata_nexus",
+      "notes": "Failed to hold support; breached Put Wall (7400.00). [ThetaData Verified Options Chain]"
+    },
     {
       "date": "2026-11-30",
       "prior_flip": 7330.9,
