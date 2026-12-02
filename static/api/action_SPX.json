@@ -1,7 +1,7 @@
 {
   "symbol": "SPX",
   "date": "2026-12-01",
-  "updated_at": "2026-12-02T11:50:20.511192+00:00",
+  "updated_at": "2026-12-02T16:05:48.961492+00:00",
   "spot_price": 7404.2,
   "prior_close": 7344.73,
   "flip_level": 7381.5,
@@ -18,7 +18,7 @@
     "gamma_ratio": 0.99,
     "dealer_hedging": "Vol-Dampening (Mean Reverting: Buy Dips / Sell Rips)",
     "cash_account_rule": "Settle T+1. Fixed premium risk. Exit on opening push to Call Wall or cut at VWAP violation.",
-    "updated_at": "2026-12-02T11:50:20.511192+00:00",
+    "updated_at": "2026-12-02T16:05:48.961492+00:00",
     "data_source": "thetadata_nexus"
   }
 }
