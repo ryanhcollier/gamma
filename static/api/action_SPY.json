@@ -1,7 +1,7 @@
 {
   "symbol": "SPY",
   "date": "2026-12-02",
-  "updated_at": "2026-12-03T15:53:42.876040+00:00",
+  "updated_at": "2026-12-03T20:32:12.995421+00:00",
   "spot_price": 738.86,
   "prior_close": 739.05,
   "flip_level": 747.4,
@@ -18,7 +18,7 @@
     "gamma_ratio": 0.67,
     "dealer_hedging": "Vol-Expanding (Trend Accelerating: Sell Breaks / Chase Momentum)",
     "cash_account_rule": "Settle T+1. Fast execution. Target Put Wall breakdown; avoid holding through chop.",
-    "updated_at": "2026-12-03T15:53:42.876040+00:00",
+    "updated_at": "2026-12-03T20:32:12.995421+00:00",
     "data_source": "thetadata_nexus"
   }
 }

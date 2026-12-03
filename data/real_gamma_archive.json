@@ -8,7 +8,7 @@
       "regime": "-Gamma",
       "call_wall_oi": 8723308,
       "put_wall_oi": 6362313,
-      "recorded_at": "2026-12-03T15:53:42.955093+00:00",
+      "recorded_at": "2026-12-03T20:32:12.998036+00:00",
       "source": "thetadata_nexus"
     },
     "2026-12-01": {
@@ -494,7 +494,7 @@
       "regime": "+Gamma",
       "call_wall_oi": 233170,
       "put_wall_oi": 183770,
-      "recorded_at": "2026-12-03T15:53:58.329524+00:00",
+      "recorded_at": "2026-12-03T20:32:26.333811+00:00",
       "source": "thetadata_nexus"
     },
     "2026-12-01": {
