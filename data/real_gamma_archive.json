@@ -1,5 +1,16 @@
 {
   "SPY": {
+    "2026-12-02": {
+      "flip_level": 747.4,
+      "call_wall": 740.0,
+      "put_wall": 740.0,
+      "net_gamma": -7247381939.0,
+      "regime": "-Gamma",
+      "call_wall_oi": 8723308,
+      "put_wall_oi": 6362313,
+      "recorded_at": "2026-12-03T15:53:42.955093+00:00",
+      "source": "thetadata_nexus"
+    },
     "2026-12-01": {
       "flip_level": 726.35,
       "call_wall": 740.0,
@@ -475,6 +486,17 @@
     }
   },
   "SPX": {
+    "2026-12-02": {
+      "flip_level": 7396.7,
+      "call_wall": 7420.0,
+      "put_wall": 7400.0,
+      "net_gamma": 621527266.0,
+      "regime": "+Gamma",
+      "call_wall_oi": 233170,
+      "put_wall_oi": 183770,
+      "recorded_at": "2026-12-03T15:53:58.329524+00:00",
+      "source": "thetadata_nexus"
+    },
     "2026-12-01": {
       "flip_level": 7381.5,
       "call_wall": 7410.0,
