@@ -8,7 +8,7 @@
       "regime": "-Gamma",
       "call_wall_oi": 37363,
       "put_wall_oi": 131448,
-      "recorded_at": "2026-12-09T00:08:08.355384+00:00",
+      "recorded_at": "2026-12-09T04:45:15.076421+00:00",
       "source": "live_yfinance_options"
     },
     "2026-12-07": {
@@ -531,14 +531,14 @@
   },
   "SPX": {
     "2026-12-08": {
-      "flip_level": 7305.86,
-      "call_wall": 7350.0,
-      "put_wall": 7250.0,
-      "net_gamma": -161027873.0,
+      "flip_level": 7344.17,
+      "call_wall": 6560.0,
+      "put_wall": 8025.0,
+      "net_gamma": -56231.0,
       "regime": "-Gamma",
-      "call_wall_oi": 29970,
-      "put_wall_oi": 13720,
-      "recorded_at": "2026-12-09T00:08:18.208694+00:00",
+      "call_wall_oi": 2,
+      "put_wall_oi": 98,
+      "recorded_at": "2026-12-09T04:45:16.780704+00:00",
       "source": "live_yfinance_options"
     },
     "2026-12-07": {

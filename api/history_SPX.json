@@ -25,13 +25,13 @@
   "sessions": [
     {
       "date": "2026-12-08",
-      "prior_flip": 7305.86,
+      "prior_flip": 7344.17,
       "open_price": 7235.29,
       "high_price": 7270.1,
       "low_price": 7204.89,
       "close_price": 7257.08,
-      "call_wall": 7350.0,
-      "put_wall": 7250.0,
+      "call_wall": 6560.0,
+      "put_wall": 8025.0,
       "regime": "-Gamma",
       "planned_action": "Breakdown / Long Put",
       "day_high_low": "$7270.10 / $7204.89",
