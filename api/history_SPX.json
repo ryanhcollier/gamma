@@ -1,13 +1,13 @@
 {
   "symbol": "SPX",
-  "total_sessions": 48,
-  "winning_days": 18,
+  "total_sessions": 49,
+  "winning_days": 19,
   "losing_days": 29,
   "scratch_days": 1,
-  "win_rate_pct": 38.3,
-  "total_win_rate_pct": 37.5,
-  "avg_return_proxy_pct": 0.44,
-  "summary_banner": "38.3% Win Rate (18W - 29L) (1 Scratches)",
+  "win_rate_pct": 39.6,
+  "total_win_rate_pct": 38.8,
+  "avg_return_proxy_pct": 0.51,
+  "summary_banner": "39.6% Win Rate (19W - 29L) (1 Scratches)",
   "regime_stats": {
     "positive_gamma": {
       "count": 23,
@@ -16,13 +16,31 @@
       "win_rate": 0.0
     },
     "negative_gamma": {
-      "count": 25,
-      "wins": 18,
+      "count": 26,
+      "wins": 19,
       "losses": 7,
-      "win_rate": 72.0
+      "win_rate": 73.1
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-09",
+      "prior_flip": 7388.27,
+      "open_price": 7239.39,
+      "high_price": 7287.51,
+      "low_price": 7157.31,
+      "close_price": 7258.07,
+      "call_wall": 7400.0,
+      "put_wall": 7000.0,
+      "regime": "-Gamma",
+      "planned_action": "Breakdown / Long Put",
+      "day_high_low": "$7287.51 / $7157.31",
+      "result": "WIN",
+      "return_proxy": 3.63,
+      "is_real_gamma": true,
+      "gamma_source": "live_yfinance_options",
+      "notes": "Negative gamma cascade: printed low of 7157.31 (hit Put Wall 7000.00 or -1.1%). [Verified Exchange Options Chain]"
+    },
     {
       "date": "2026-12-08",
       "prior_flip": 7344.17,

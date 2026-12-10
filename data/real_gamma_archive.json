@@ -1,5 +1,16 @@
 {
   "SPY": {
+    "2026-12-09": {
+      "flip_level": 733.17,
+      "call_wall": 735.0,
+      "put_wall": 730.0,
+      "net_gamma": -654551109.0,
+      "regime": "-Gamma",
+      "call_wall_oi": 52696,
+      "put_wall_oi": 83167,
+      "recorded_at": "2026-12-10T04:11:49.208286+00:00",
+      "source": "live_yfinance_options"
+    },
     "2026-12-08": {
       "flip_level": 732.91,
       "call_wall": 730.0,
@@ -530,6 +541,17 @@
     }
   },
   "SPX": {
+    "2026-12-09": {
+      "flip_level": 7388.27,
+      "call_wall": 7400.0,
+      "put_wall": 7000.0,
+      "net_gamma": -550564654.0,
+      "regime": "-Gamma",
+      "call_wall_oi": 67049,
+      "put_wall_oi": 466667,
+      "recorded_at": "2026-12-10T04:12:07.265046+00:00",
+      "source": "live_yfinance_options"
+    },
     "2026-12-08": {
       "flip_level": 7344.17,
       "call_wall": 6560.0,
