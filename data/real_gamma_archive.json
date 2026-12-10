@@ -12,15 +12,15 @@
       "source": "live_yfinance_options"
     },
     "2026-12-08": {
-      "flip_level": 732.91,
-      "call_wall": 730.0,
-      "put_wall": 715.0,
-      "net_gamma": -716143559.0,
+      "flip_level": 725.53,
+      "call_wall": 725.0,
+      "put_wall": 723.0,
+      "net_gamma": -1441322862.0,
       "regime": "-Gamma",
-      "call_wall_oi": 37363,
-      "put_wall_oi": 131448,
-      "recorded_at": "2026-12-09T04:45:15.076421+00:00",
-      "source": "live_yfinance_options"
+      "call_wall_oi": 7146428,
+      "put_wall_oi": 5668040,
+      "recorded_at": "2026-12-10T08:49:10.745209+00:00",
+      "source": "thetadata_nexus"
     },
     "2026-12-07": {
       "flip_level": 734.05,
@@ -553,15 +553,15 @@
       "source": "live_yfinance_options"
     },
     "2026-12-08": {
-      "flip_level": 7344.17,
-      "call_wall": 6560.0,
-      "put_wall": 8025.0,
-      "net_gamma": -56231.0,
-      "regime": "-Gamma",
-      "call_wall_oi": 2,
-      "put_wall_oi": 98,
-      "recorded_at": "2026-12-09T04:45:16.780704+00:00",
-      "source": "live_yfinance_options"
+      "flip_level": 7236.34,
+      "call_wall": 7260.0,
+      "put_wall": 7250.0,
+      "net_gamma": 2692715566.0,
+      "regime": "+Gamma",
+      "call_wall_oi": 198991,
+      "put_wall_oi": 155280,
+      "recorded_at": "2026-12-10T08:49:25.542737+00:00",
+      "source": "thetadata_nexus"
     },
     "2026-12-07": {
       "flip_level": 6644.74,
