@@ -1,7 +1,7 @@
 {
   "symbol": "SPY",
   "date": "2026-12-09",
-  "updated_at": "2026-12-11T06:37:49.602473+00:00",
+  "updated_at": "2026-12-11T10:10:44.276988+00:00",
   "spot_price": 724.75,
   "prior_close": 724.36,
   "flip_level": 721.88,
@@ -18,7 +18,7 @@
     "gamma_ratio": 1.08,
     "dealer_hedging": "Vol-Dampening (Mean Reverting: Buy Dips / Sell Rips)",
     "cash_account_rule": "Settle T+1. Fixed premium risk. Exit on opening push to Call Wall or cut at VWAP violation.",
-    "updated_at": "2026-12-11T06:37:49.602473+00:00",
+    "updated_at": "2026-12-11T10:10:44.276988+00:00",
     "data_source": "thetadata_nexus"
   }
 }

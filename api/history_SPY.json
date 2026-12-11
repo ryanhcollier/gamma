@@ -1,13 +1,13 @@
 {
   "symbol": "SPY",
-  "total_sessions": 49,
-  "winning_days": 18,
+  "total_sessions": 50,
+  "winning_days": 19,
   "losing_days": 30,
   "scratch_days": 1,
-  "win_rate_pct": 37.5,
-  "total_win_rate_pct": 36.7,
-  "avg_return_proxy_pct": 0.94,
-  "summary_banner": "37.5% Win Rate (18W - 30L) (1 Scratches)",
+  "win_rate_pct": 38.8,
+  "total_win_rate_pct": 38.0,
+  "avg_return_proxy_pct": 1.06,
+  "summary_banner": "38.8% Win Rate (19W - 30L) (1 Scratches)",
   "regime_stats": {
     "positive_gamma": {
       "count": 21,
@@ -16,13 +16,31 @@
       "win_rate": 0.0
     },
     "negative_gamma": {
-      "count": 28,
-      "wins": 18,
+      "count": 29,
+      "wins": 19,
       "losses": 10,
-      "win_rate": 64.3
+      "win_rate": 65.5
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-10",
+      "prior_flip": 725.4,
+      "open_price": 718.19,
+      "high_price": 725.58,
+      "low_price": 702.75,
+      "close_price": 703.5,
+      "call_wall": 708.0,
+      "put_wall": 705.0,
+      "regime": "-Gamma",
+      "planned_action": "Breakdown / Long Put",
+      "day_high_low": "$725.58 / $702.75",
+      "result": "WIN",
+      "return_proxy": 6.88,
+      "is_real_gamma": true,
+      "gamma_source": "thetadata_nexus",
+      "notes": "Negative gamma cascade: printed low of 702.75 (hit Put Wall 705.00 or -2.1%). [ThetaData Verified Options Chain]"
+    },
     {
       "date": "2026-12-09",
       "prior_flip": 721.88,

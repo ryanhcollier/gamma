@@ -1,5 +1,16 @@
 {
   "SPY": {
+    "2026-12-10": {
+      "flip_level": 725.4,
+      "call_wall": 708.0,
+      "put_wall": 705.0,
+      "net_gamma": -14501673788.0,
+      "regime": "-Gamma",
+      "call_wall_oi": 102382,
+      "put_wall_oi": 4738556,
+      "recorded_at": "2026-12-11T10:10:48.903425+00:00",
+      "source": "thetadata_nexus"
+    },
     "2026-12-09": {
       "flip_level": 721.88,
       "call_wall": 725.0,
@@ -8,7 +19,7 @@
       "regime": "+Gamma",
       "call_wall_oi": 3243910,
       "put_wall_oi": 2001656,
-      "recorded_at": "2026-12-11T06:37:49.605412+00:00",
+      "recorded_at": "2026-12-11T10:10:44.279767+00:00",
       "source": "thetadata_nexus"
     },
     "2026-12-08": {
@@ -541,6 +552,17 @@
     }
   },
   "SPX": {
+    "2026-12-10": {
+      "flip_level": 7053.14,
+      "call_wall": 7070.0,
+      "put_wall": 7060.0,
+      "net_gamma": -116238864.0,
+      "regime": "-Gamma",
+      "call_wall_oi": 49428,
+      "put_wall_oi": 82246,
+      "recorded_at": "2026-12-11T10:10:59.209989+00:00",
+      "source": "thetadata_nexus"
+    },
     "2026-12-09": {
       "flip_level": 7228.93,
       "call_wall": 7250.0,
