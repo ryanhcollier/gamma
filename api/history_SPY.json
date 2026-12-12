@@ -1,13 +1,13 @@
 {
   "symbol": "SPY",
-  "total_sessions": 50,
+  "total_sessions": 51,
   "winning_days": 19,
-  "losing_days": 30,
+  "losing_days": 31,
   "scratch_days": 1,
-  "win_rate_pct": 38.8,
-  "total_win_rate_pct": 38.0,
-  "avg_return_proxy_pct": 1.06,
-  "summary_banner": "38.8% Win Rate (19W - 30L) (1 Scratches)",
+  "win_rate_pct": 38.0,
+  "total_win_rate_pct": 37.3,
+  "avg_return_proxy_pct": 0.98,
+  "summary_banner": "38.0% Win Rate (19W - 31L) (1 Scratches)",
   "regime_stats": {
     "positive_gamma": {
       "count": 21,
@@ -16,13 +16,31 @@
       "win_rate": 0.0
     },
     "negative_gamma": {
-      "count": 29,
+      "count": 30,
       "wins": 19,
-      "losses": 10,
-      "win_rate": 65.5
+      "losses": 11,
+      "win_rate": 63.3
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-11",
+      "prior_flip": 720.4,
+      "open_price": 703.04,
+      "high_price": 711.43,
+      "low_price": 701.79,
+      "close_price": 705.29,
+      "call_wall": 707.0,
+      "put_wall": 706.0,
+      "regime": "-Gamma",
+      "planned_action": "Breakdown / Long Put",
+      "day_high_low": "$711.43 / $701.79",
+      "result": "LOSS",
+      "return_proxy": -2.98,
+      "is_real_gamma": true,
+      "gamma_source": "thetadata_nexus",
+      "notes": "Bear trap: failed breakdown, squeezed through 711.43. [ThetaData Verified Options Chain]"
+    },
     {
       "date": "2026-12-10",
       "prior_flip": 725.4,
